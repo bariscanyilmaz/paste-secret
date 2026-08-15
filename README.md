@@ -1,3 +1,5 @@
+
+
 # Paste-Secret
 
 Paste your GitHub Secrets in files
@@ -8,7 +10,7 @@ Paste your GitHub Secrets in files
 
 **Required** `secrets` : Secrets ise JSON object array. Holds filename, keys and values which will be replaced
 
-Structure of object array is `[{"filename":"TARGETFILE","keys"[{"key":"PARAMETER","value":"YOURSECRETVALUE"} ]}]`
+Structure of object array is `[{"filename":"TARGETFILE","keys":[{"key":"PARAMETER","value":"YOURSECRETVALUE"} ]}]`
 
 Put your keys in curly braces `{{PARAMETER}}` in target file
 
